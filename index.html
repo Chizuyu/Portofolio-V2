@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html class="dark" lang="en" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>RPL Software Engineering | Portfolio</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;700;900&amp;family=Inter:wght@400;600;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#121414",
+                        "secondary-fixed": "#e2e2e2",
+                        "error-container": "#93000a",
+                        "on-background": "#e2e2e2",
+                        "tertiary-container": "#727171",
+                        "surface-dim": "#121414",
+                        "primary-container": "#da291c",
+                        "surface-container-lowest": "#0c0f0f",
+                        "on-tertiary-container": "#faf6f6",
+                        "tertiary-fixed": "#e5e2e1",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#410000",
+                        "on-tertiary": "#313030",
+                        "surface": "#121414",
+                        "on-secondary-container": "#b5b5b5",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "surface-bright": "#37393a",
+                        "secondary": "#c6c6c6",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "inverse-on-surface": "#2f3131",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "on-primary-container": "#fff5f3",
+                        "primary": "#ffb4a8",
+                        "surface-container-high": "#282a2b",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-container": "#1e2020",
+                        "on-surface-variant": "#e6bdb7",
+                        "on-error": "#690005",
+                        "on-primary-fixed-variant": "#930001",
+                        "on-surface": "#e2e2e2",
+                        "surface-container-low": "#1a1c1c",
+                        "on-secondary-fixed-variant": "#474747",
+                        "surface-variant": "#333535",
+                        "inverse-primary": "#be0f09",
+                        "on-secondary-fixed": "#1b1b1b",
+                        "outline-variant": "#5c403b",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "surface-container-highest": "#333535",
+                        "tertiary": "#c8c6c5",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-secondary": "#303030",
+                        "outline": "#ac8883",
+                        "on-primary": "#690000",
+                        "secondary-container": "#474747",
+                        "surface-tint": "#ffb4a8",
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#ffdad4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "xl": "48px",
+                        "sm": "8px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "margin": "32px",
+                        "base": "4px",
+                        "lg": "24px",
+                        "md": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-h3": ["Chivo"],
+                        "label-sm": ["Inter"],
+                        "headline-h2": ["Chivo"],
+                        "headline-h1": ["Chivo"],
+                        "button-label": ["Inter"],
+                        "body-main": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-h3": ["16px", { "lineHeight": "22.4px", "fontWeight": "500" }],
+                        "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }],
+                        "headline-h2": ["18px", { "lineHeight": "21.6px", "letterSpacing": "0.01em", "fontWeight": "700" }],
+                        "headline-h1": ["26px", { "lineHeight": "39px", "letterSpacing": "-0.02em", "fontWeight": "500" }],
+                        "button-label": ["12px", { "lineHeight": "12px", "letterSpacing": "0.1em", "fontWeight": "400" }],
+                        "body-main": ["13px", { "lineHeight": "19.5px", "letterSpacing": "0.01em", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        .speed-line::after {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 25%;
+            height: 50%;
+            width: 2px;
+            background-color: #DA291C;
+        }
+
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+        }
+
+        input:focus {
+            border-color: #da291c !important;
+            outline: none;
+            box-shadow: none;
+        }
+    </style>
+</head>
+
+<body class="font-body-main selection:bg-primary-container selection:text-white overflow-x-hidden">
+    <!-- TOP NAVIGATION -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin h-xl max-w-[1440px] mx-auto bg-background/80 backdrop-blur-md dark:bg-background/80 border-b border-outline-variant/20">
+        <div class="font-headline-h2 text-headline-h2 font-bold tracking-tighter text-on-background">Yazid's Corner
+        </div>
+        <div class="hidden md:flex items-center gap-xl h-full">
+            <a class="font-button-label text-button-label text-primary-container dark:text-primary font-bold border-b-2 border-primary-container h-full flex items-center px-xs transition-transform duration-200 active:scale-95"
+                href="#">HOME</a>
+            <a class="font-button-label text-button-label text-on-background dark:text-on-background opacity-80 hover:text-primary-container dark:hover:text-primary transition-colors duration-300 h-full flex items-center px-xs transition-transform duration-200 active:scale-95"
+                href="#tech">TECH STACKS</a>
+            <a class="font-button-label text-button-label text-on-background dark:text-on-background opacity-80 hover:text-primary-container dark:hover:text-primary transition-colors duration-300 h-full flex items-center px-xs transition-transform duration-200 active:scale-95"
+                href="#projects">PROJECTS</a>
+            <a class="font-button-label text-button-label text-on-background dark:text-on-background opacity-80 hover:text-primary-container dark:hover:text-primary transition-colors duration-300 h-full flex items-center px-xs transition-transform duration-200 active:scale-95"
+                href="#contact">CONTACT</a>
+        </div>
+    </nav>
+    <main class="w-full max-w-[1440px] mx-auto pt-xl">
+        <!-- HERO SECTION -->
+        <section class="min-h-[819px] flex flex-col justify-center px-margin bg-[#000000] relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10 pointer-events-none">
+                <div class="absolute w-full h-full"
+                    style="background-image: linear-gradient(rgba(218, 41, 28, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(218, 41, 28, 0.1) 1px, transparent 1px); background-size: 40px 40px;">
+                </div>
+            </div>
+            <div class="relative z-10 max-w-4xl">
+                <h1 class="font-headline-h1 text-[48px] md:text-[64px] leading-[1.1] font-black tracking-tight mb-md">
+                    ENGINEERING <span class="text-primary-container">PRECISION.</span><br>BUILDING DIGITAL PERFORMANCE.
+                </h1>
+                <p
+                    class="font-body-main text-[18px] md:text-[22px] text-secondary opacity-80 mb-xl max-w-2xl leading-relaxed">
+                    Software Engineer (RPL) specializing in crafting multi-platform applications and high-performance
+                    backend architectures.
+                </p>
+                <div class="flex flex-wrap gap-md mb-xl">
+                    <button
+                        class="h-[44px] px-xl bg-primary-container text-white font-bold font-button-label text-button-label rounded-[2px] transition-all hover:bg-[#B01E0A] flex items-center justify-center speed-line relative">
+                        VIEW PROJECTS
+                    </button>
+                </div>
+                <div class="flex items-center gap-lg">
+                    <a class="font-button-label text-button-label tracking-widest text-white hover:text-primary-container transition-colors duration-300"
+                        href="https://github.com/chizuyu">GITHUB</a>
+                    <div class="w-[40px] h-[1px] bg-outline-variant/30"></div>
+                    <a class="font-button-label text-button-label tracking-widest text-white hover:text-primary-container transition-colors duration-300"
+                        href="https://linkedin.com">LINKEDIN</a>
+                    <div class="w-[40px] h-[1px] bg-outline-variant/30"></div>
+                    <a class="font-button-label text-button-label tracking-widest text-white hover:text-primary-container transition-colors duration-300"
+                        href="https://instagram.com/hazaamii">INSTAGRAM</a>
+                </div>
+            </div>
+        </section>
+        <!-- TECH STACKS -->
+        <section class="py-xl px-margin bg-[#181818] border-y border-outline-variant/10" id="tech">
+            <div class="flex flex-col md:flex-row md:items-center justify-between mb-xl gap-md">
+                <h2 class="font-headline-h2 text-[24px] uppercase tracking-[0.2em] flex items-center gap-md">
+                    TECHNICAL COMPETENCIES <span
+                        class="hidden md:inline-block w-xl h-[2px] bg-primary-container"></span> SKILLS
+                </h2>
+                <div class="font-label-sm text-label-sm text-primary-container uppercase tracking-widest">Performance
+                    Engineered</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <!-- Mobile/Multi-platform -->
+                <div
+                    class="p-lg border border-outline-variant/10 bg-background hover:border-primary-container/40 transition-colors duration-300">
+                    <div class="flex items-center gap-sm mb-md text-primary-container">
+                        <span class="material-symbols-outlined" data-icon="edgesensor_high">edgesensor_high</span>
+                        <span class="font-headline-h3 text-headline-h3 uppercase">Mobile / Multi-platform</span>
+                    </div>
+                    <ul class="space-y-sm">
+                        <li class="flex justify-between items-center py-xs border-b border-outline-variant/5">
+                            <span class="font-body-main opacity-80">Flutter</span>
+                            <span class="font-label-sm text-label-sm text-primary-container">ADVANCED</span>
+                        </li>
+                        <li class="flex justify-between items-center py-xs border-b border-outline-variant/5">
+                            <span class="font-body-main opacity-80">Dart</span>
+                            <span class="font-label-sm text-label-sm text-primary-container">CORE</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Backend -->
+                <div
+                    class="p-lg border border-outline-variant/10 bg-background hover:border-primary-container/40 transition-colors duration-300">
+                    <div class="flex items-center gap-sm mb-md text-primary-container">
+                        <span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+                        <span class="font-headline-h3 text-headline-h3 uppercase">Backend Architecture</span>
+                    </div>
+                    <ul class="space-y-sm">
+                        <li class="flex justify-between items-center py-xs border-b border-outline-variant/5">
+                            <span class="font-body-main opacity-80">Java</span>
+                            <span class="font-label-sm text-label-sm text-primary-container">ENTERPRISE</span>
+                        </li>
+                        <li class="flex justify-between items-center py-xs border-b border-outline-variant/5">
+                            <span class="font-body-main opacity-80">PHP / Laravel</span>
+                            <span class="font-label-sm text-label-sm text-primary-container">FULL-STACK</span>
+                        </li>
+                    </ul>
+                </div>
+                <!-- UI/UX -->
+                <div
+                    class="p-lg border border-outline-variant/10 bg-background hover:border-primary-container/40 transition-colors duration-300">
+                    <div class="flex items-center gap-sm mb-md text-primary-container">
+                        <span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+                        <span class="font-headline-h3 text-headline-h3 uppercase">UI/UX Design</span>
+                    </div>
+                    <ul class="space-y-sm">
+                        <li class="flex justify-between items-center py-xs border-b border-outline-variant/5">
+                            <span class="font-body-main opacity-80">Figma</span>
+                            <span class="font-label-sm text-label-sm text-primary-container">PROTOTYPING</span>
+                        </li>
+                        <li class="flex justify-between items-center py-xs border-b border-outline-variant/5">
+                            <span class="font-body-main opacity-80">Adobe Illustrator</span>
+                            <span class="font-label-sm text-label-sm text-primary-container">VECTOR</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- PROJECT PREVIEW -->
+        <section class="py-xl px-margin bg-[#000000]" id="projects">
+            <div class="mb-xl">
+                <h2 class="font-headline-h2 text-[24px] uppercase tracking-[0.2em] mb-xs">SELECTED WORK / PROJECT
+                    PREVIEW</h2>
+                <p class="font-label-sm text-label-sm text-secondary opacity-60">SHOWCASING TECHNICAL EXCELLENCE AND
+                    AERODYNAMIC CODE</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                <!-- Project Card 1 -->
+                <div
+                    class="bg-white group overflow-hidden rounded-lg flex flex-col h-full border border-outline-variant/20">
+                    <div class="h-[240px] bg-surface-container overflow-hidden">
+                        <img alt="Project 1"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-105"
+                            data-alt="A sophisticated architectural photograph of a high-tech server room with glowing blue and red indicators, presented in a minimalist and clean aesthetic. The lighting is sharp and cinematic, emphasizing the precision engineering and industrial design of the software infrastructure. The overall tone is professional, dark, and high-contrast, mirroring luxury automotive design."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Ryi4GG60ubfdUPGJWI5ZzM2o_ixrMXAwNPKqU_vNPlupsQV4AYvgkHd1djMoEXKNTkvj1MYKbppUu938-sJ0F62xti4mjphKcmISujvOCL2p1vOLsJ3bLWG2Uch-xhJ3x2-UpvPQxBrZ18eeUJPImqlD_jmk4U4t32ZVzRI3850pcqdMuo2kdnBTZoEjHbN5ZdO9H3B1Y86SfGWjJt0nla65I-zxcoJqbngntAwmzql_mhazkXe8zLq9ExCeQqWOjFc-eIssuh8">
+                    </div>
+                    <div class="p-lg flex flex-col flex-grow">
+                        <span class="font-label-sm text-label-sm text-primary-container mb-sm">ENTERPRISE SYSTEM</span>
+                        <h3 class="font-headline-h3 text-headline-h3 text-black mb-md uppercase font-bold">Veloce CMS
+                            Architecture</h3>
+                        <p class="font-body-main text-black/80 mb-xl flex-grow">A high-performance content management
+                            system built with Laravel and optimized for sub-100ms response times globally.</p>
+                        <button
+                            class="w-full h-[40px] bg-primary-container text-white font-bold font-button-label text-button-label transition-colors hover:bg-[#B01E0A]">
+                            EXPLORE SOURCE CODE
+                        </button>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div
+                    class="bg-white group overflow-hidden rounded-lg flex flex-col h-full border border-outline-variant/20">
+                    <div class="h-[240px] bg-surface-container overflow-hidden">
+                        <img alt="Project 2"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-105"
+                            data-alt="Macro detail shot of a sophisticated mechanical interface with brushed metal textures and glowing red accents. The image captures the essence of technical precision and advanced manufacturing, using a high-contrast black and white palette with strategic red highlights. The lighting is focused and dramatic, highlighting the fine craftsmanship and industrial power."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoGqV9JIxYt6hI-r9uzgymW1RoAd9lXJ1SmYMJq5a37Nj3jMVmeHaWO7K64fhR4sqAPFr7ATBJDKMBuSBC491NozwS3d9DRt0gH4Ta4glcXbGdcDRwOIj6mDJMacM2OKNNCU3bw6CjoKyllhXMXh5He17sEiVayUhkPEGszvtLesLWsBwRlamYWAKLxGQ5PfFVO0g5_Zp2LeVu1dnWFLY22EtzSvEDI81llroO9AsoiaSkWRwozfjCdFnHaf9hGYYeRKecJL6sW90">
+                    </div>
+                    <div class="p-lg flex flex-col flex-grow">
+                        <span class="font-label-sm text-label-sm text-primary-container mb-sm">MOBILE PLATFORM</span>
+                        <h3 class="font-headline-h3 text-headline-h3 text-black mb-md uppercase font-bold">Scuderia App
+                            Ecosystem</h3>
+                        <p class="font-body-main text-black/80 mb-xl flex-grow">Cross-platform Flutter application for
+                            telemetry visualization and real-time asset tracking in industrial environments.</p>
+                        <button
+                            class="w-full h-[40px] bg-primary-container text-white font-bold font-button-label text-button-label transition-colors hover:bg-[#B01E0A]">
+                            VIEW LIVE DEMO
+                        </button>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div
+                    class="bg-white group overflow-hidden rounded-lg flex flex-col h-full border border-outline-variant/20">
+                    <div class="h-[240px] bg-surface-container overflow-hidden">
+                        <img alt="Project 3"
+                            class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-105"
+                            data-alt="Professional data visualization dashboard displayed on a high-resolution screen in a dimly lit studio. The interface is composed of sharp lines, technical grids, and vibrant red data points against a deep charcoal background. The visual style is aggressive and modern, reflecting high-speed performance and precise software engineering standards."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY_TtBtxbbWi-S1t3VmFyaxWscj9aFxM5OiCeYEK5MF4N1HrI-pBLcGWD1k1bzyQjPuyEes1f9uOy6847HGKsle2uPloVOPo315ChjtGsN_gaboRvOHf71dK-rwAZ7CuBLlMWVKa-MhLJQ7uMV6uNDuo7C3JeD6QU9wiUHXVeN3nMivsDdjxov4DUU_f0T2muH0yOX9ZtlJcB0lyUNBDVR5r4ODKqmWRgL1Cj6gtsdugOsQzOlofXuMHlr7NQxH8sHISY0VvKDLs8">
+                    </div>
+                    <div class="p-lg flex flex-col flex-grow">
+                        <span class="font-label-sm text-label-sm text-primary-container mb-sm">DATA VISUALIZATION</span>
+                        <h3 class="font-headline-h3 text-headline-h3 text-black mb-md uppercase font-bold">Monza
+                            Performance Dashboard</h3>
+                        <p class="font-body-main text-black/80 mb-xl flex-grow">Real-time data engine processing
+                            millions of events per second with high-fidelity visualization components.</p>
+                        <button
+                            class="w-full h-[40px] bg-primary-container text-white font-bold font-button-label text-button-label transition-colors hover:bg-[#B01E0A]">
+                            EXPLORE SOURCE CODE
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CONTACT SECTION -->
+        <section class="py-xl px-margin bg-[#181818] border-t border-outline-variant/10" id="contact">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-xl">
+                    <h2 class="font-headline-h2 text-[24px] uppercase tracking-[0.2em] mb-sm">CONNECT / INQUIRIES</h2>
+                    <p class="font-body-main opacity-60">Ready to engineer your next high-performance digital asset.</p>
+                </div>
+                <form class="space-y-lg">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+                        <div class="flex flex-col gap-xs">
+                            <label
+                                class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container">NAME</label>
+                            <input
+                                class="h-[50px] bg-background border border-secondary/20 rounded-none px-md text-white font-body-main transition-all"
+                                placeholder="Your Full Name" type="text">
+                        </div>
+                        <div class="flex flex-col gap-xs">
+                            <label
+                                class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container">EMAIL</label>
+                            <input
+                                class="h-[50px] bg-background border border-secondary/20 rounded-none px-md text-white font-body-main transition-all"
+                                placeholder="email@address.com" type="email">
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-xs">
+                        <label
+                            class="font-label-sm text-label-sm uppercase tracking-widest text-primary-container">MESSAGE</label>
+                        <textarea
+                            class="bg-background border border-secondary/20 rounded-none p-md text-white font-body-main transition-all"
+                            placeholder="Briefly describe your project or inquiry..." rows="4"></textarea>
+                    </div>
+                    <button
+                        class="w-full h-[50px] bg-primary-container text-white font-bold font-button-label text-button-label uppercase tracking-widest transition-all hover:bg-[#B01E0A] flex items-center justify-center gap-md"
+                        type="submit">
+                        SUBMIT MESSAGE
+                        <span class="material-symbols-outlined" data-icon="send">send</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer
+        class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/30 py-lg">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center px-margin w-full max-w-[1440px] mx-auto gap-lg">
+            <div class="font-headline-h3 text-headline-h3 text-on-surface font-bold tracking-tighter">Yazid's Corner
+            </div>
+            <div
+                class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant text-center md:text-left">
+                © 2024 RPL SOFTWARE ENGINEERING. ALL RIGHTS RESERVED.
+            </div>
+            <div class="flex gap-lg">
+                <a class="font-label-sm text-label-sm uppercase tracking-widest text-primary dark:text-primary hover:text-on-surface hover:underline transition-opacity duration-200"
+                    href="#">GITHUB</a>
+                <a class="font-label-sm text-label-sm uppercase tracking-widest text-primary dark:text-primary hover:text-on-surface hover:underline transition-opacity duration-200"
+                    href="#">LINKEDIN</a>
+                <a class="font-label-sm text-label-sm uppercase tracking-widest text-primary dark:text-primary hover:text-on-surface hover:underline transition-opacity duration-200"
+                    href="#">INSTAGRAM</a>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
